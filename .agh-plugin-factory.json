@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "bloomtutor-dsh",
+  "version": "0.1.0",
+  "canonicalId": "npm:bloomtutor-dsh@0.1.0",
+  "originRepo": "Li-Evan/BloomTutor",
+  "sourceDigest": "sha256:87b1785a32b435155df1debbf20f941742064bc14037a52a4c2c984bd1ae7e04",
+  "candidateDigest": "sha256:149eee2843b0e685478b4c7162c719c3973e03eede24672e1a3ca6145a218791",
+  "updatedAt": "2026-12-20T13:31:45.504Z"
+}
